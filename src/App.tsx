@@ -14,6 +14,8 @@ import { Insurance } from './pages/Insurance'
 import { Payments } from './pages/Payments'
 import { Marketplace } from './pages/Marketplace'
 import { ShotList } from './pages/ShotList'
+import { Inventory } from './pages/Inventory'
+import { Responsibility } from './pages/Responsibility'
 
 function AppShell({ children }: { children: ReactNode }) {
   return <Layout>{children}</Layout>
@@ -63,6 +65,22 @@ function App() {
           element={
             <AppShell>
               <Timeline />
+            </AppShell>
+          }
+        />
+        <Route
+          path="/inventory"
+          element={
+            <AppShell>
+              <Inventory />
+            </AppShell>
+          }
+        />
+        <Route
+          path="/responsibility"
+          element={
+            <AppShell>
+              <Responsibility />
             </AppShell>
           }
         />

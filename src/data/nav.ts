@@ -15,6 +15,8 @@ export const NAV_ITEMS: NavItem[] = [
   { to: '/guests', weddingLabel: 'Guests', corporateLabel: 'Attendees', icon: 'Users' },
   { to: '/vendors', weddingLabel: 'Vendors', corporateLabel: 'Vendors', icon: 'Store' },
   { to: '/timeline', weddingLabel: 'Timeline', corporateLabel: 'Agenda', icon: 'CalendarClock' },
+  { to: '/inventory', weddingLabel: 'Inventory', corporateLabel: 'Inventory', icon: 'Package' },
+  { to: '/responsibility', weddingLabel: 'Responsibility', corporateLabel: 'Responsibility', icon: 'ClipboardCheck' },
   { to: '/contracts', weddingLabel: 'Contracts', corporateLabel: 'Contracts', icon: 'FileText' },
   { to: '/insurance', weddingLabel: 'Insurance', corporateLabel: 'Insurance', icon: 'ShieldCheck' },
   { to: '/payments', weddingLabel: 'Payments', corporateLabel: 'Payments', icon: 'CreditCard' },

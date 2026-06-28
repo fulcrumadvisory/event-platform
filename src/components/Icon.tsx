@@ -9,6 +9,8 @@ import {
   CreditCard,
   ShoppingBag,
   Camera,
+  Package,
+  ClipboardCheck,
   type LucideIcon,
 } from 'lucide-react'
 
@@ -23,6 +25,8 @@ const ICONS: Record<string, LucideIcon> = {
   CreditCard,
   ShoppingBag,
   Camera,
+  Package,
+  ClipboardCheck,
 }
 
 export function Icon({
